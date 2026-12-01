@@ -1,0 +1,9 @@
+# Asset Management Models
+
+```amx
+import { Identifiable, Timestampable } from "./base.amx"
+
+export type Asset extends Identifiable, Timestampable {
+  name: String
+}
+```

@@ -1,0 +1,14 @@
+# Base Models
+
+This file defines the base models that the rest of the digital twin will rely on.
+
+```amx
+export type Identifiable {
+  id: String
+}
+
+export type Timestampable {
+  created_at: DateTime
+  modified_at: DateTime
+}
+```

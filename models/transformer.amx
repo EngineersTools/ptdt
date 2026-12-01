@@ -1,0 +1,19 @@
+# Transformer Models
+
+```amx
+import { Asset } from "./asset_management.amx"
+
+export enum Side = {
+  Primary
+  Secondary
+  Tertiary
+}
+
+export type Voltage {
+  side: Side
+}
+
+export type Transformer extends Asset {
+
+}
+```
